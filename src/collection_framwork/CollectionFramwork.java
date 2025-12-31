@@ -74,8 +74,13 @@ public class CollectionFramwork {
 //          }
 //       }
 
-
-
+//        ***************  HASHMAP IN LIST **************
+       HashMap< Integer,String> map= new HashMap<>();
+       map.put( 3, "Altaf");
+       map.put(2,"Tahir");
+       map.put(1,"Inam");
+       String student = map.get(1);
+      System.out.println(student);
 
 
    }
