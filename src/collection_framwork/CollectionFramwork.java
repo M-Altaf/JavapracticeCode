@@ -75,15 +75,22 @@ public class CollectionFramwork {
 //       }
 
 //        ***************  HASHMAP IN LIST **************
-       HashMap< Integer,String> map= new HashMap<>();
-       map.put( 3, "Altaf");
-       map.put(2,"Tahir");
-       map.put(1,"Inam");
-       String student = map.get(1);
-      System.out.println(student);
+//       HashMap< Integer,String> map= new HashMap<>();
+//       map.put( 3, "Altaf");
+//       map.put(2,"Tahir");
+//       map.put(1,"Inam");
+//       String student = map.get(1);
+//      System.out.println(student);
+
+
+//       *************  SOREDMAP IN TRRESORT IMPLIMENTSSTION ***********8
+
+       SortedMap<Integer, String>  map = new TreeMap<>();
+       map.put(92,"altaf" );
+       map.put(82 , "inam");
+       map.put(54 ,"Tahir");
+       System.out.println(map);
 
 
    }
    }
-
-

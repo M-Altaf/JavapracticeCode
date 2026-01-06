@@ -22,7 +22,7 @@
 //        s1.printColor(24);
 //        s1.printType("khan",22);
 
-//    *********  intretenc Simple in java  ************
+//    *********  inheritance Simple in java  ************
 
 //  public class Shape{
 //    String color = "red";
